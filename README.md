@@ -1,4 +1,4 @@
-**Moazzam Ali** — AI/ML Engineer & Software Developer
+**Software & AI systems.**
 
 **Certificates**
 - **Hugging Face:** Fundamentals of Agents · Fine-tuning Language Models
