@@ -1,5 +1,7 @@
 **Software & AI systems.**
 
+BSCS Graduate, COMSATS
+
 **Certificates**
 - **Hugging Face:** Fundamentals of Agents · Fine-tuning Language Models
 - **Claude Academy:** [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/dfb61332463a0b68bece04a82d8184eb) · [Claude Code in Action](https://academy.claude.com/verify/2040de98f4403272a85b2dbf9ad8945e)
